@@ -1,0 +1,20 @@
+meta {
+  name: user
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:5145/auth/user
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiYWRtaW4iLCJleHAiOjE3NjQ2NTQ5MTl9.0jnts756WyBjPgn2bsd5dGe36yQ1z9V683sM3pS9daw
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

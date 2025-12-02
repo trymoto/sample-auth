@@ -1,0 +1,7 @@
+﻿services:
+  rollownauthapp:
+    image: rollownauthapp
+    build:
+      context: .
+      dockerfile: RollOwnAuthApp/Dockerfile
+
